@@ -6,6 +6,8 @@ Consto is one of Norway’s leading construction and civil engineering groups, w
 
 This GitHub organization a place where we share and collaborate on software, tools, integrations, and technical experiments that support smarter project execution across the Consto group.
 
+If you are a member of our team, you can get started by reading our [Wiki](https://github.com/consto-as/wiki/wiki).
+
 ## Learn more
 
 - Website: https://consto.no
